@@ -1,0 +1,58 @@
+---
+// Professional Sass Component
+// Demonstrates clean, modern UI with Sass variables and mixins
+import '../styles/professional.scss';
+---
+
+<div class="sass-component">
+  <div class="sass-header">
+    <div class="sass-icon">
+      <svg class="sass-icon-svg" fill="currentColor" viewBox="0 0 20 20">
+        <path d="M10 12a2 2 0 100-4 2 2 0 000 4z" />
+        <path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd" />
+      </svg>
+    </div>
+    <h3 class="sass-title">Sass Component</h3>
+  </div>
+
+  <p class="sass-description">
+    This component demonstrates professional UI built with Sass variables, mixins, and nested styles.
+    Clean design with consistent theming and responsive behavior.
+  </p>
+
+  <div class="sass-content">
+    <!-- Professional Card -->
+    <div class="sass-card">
+      <div class="sass-card-header">
+        <h4 class="sass-card-title">Performance Metrics</h4>
+        <span class="sass-badge sass-badge-success">Stable</span>
+      </div>
+      <p class="sass-card-value">98.7%</p>
+      <p class="sass-card-subtitle">System uptime</p>
+      <div class="sass-progress-bar">
+        <div class="sass-progress-fill" style="width: 98%"></div>
+      </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="sass-actions">
+      <button class="sass-button sass-button-primary">
+        View Dashboard
+      </button>
+      <button class="sass-button sass-button-secondary">
+        Generate Report
+      </button>
+    </div>
+  </div>
+
+  <!-- Code Highlight -->
+  <div class="sass-code-block">
+    <div class="sass-code-title">// Sass Features Used:</div>
+    <div class="sass-code-content">
+      Variables: $primary-color, $secondary-color<br>
+      Mixins: card-style(), progress-bar()<br>
+      Nested selectors, responsive media queries<br>
+      CSS functions: darken(), lighten()
+    </div>
+  </div>
+</div>

@@ -6,5 +6,12 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
+    css: {
+      preprocessorOptions: {
+        scss: {
+          // Enable Sass processing
+        },
+      },
+    },
   },
 });

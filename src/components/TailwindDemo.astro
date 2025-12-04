@@ -1,0 +1,47 @@
+---
+// Tailwind CSS Demo Component
+---
+
+<div class="tailwind-demo bg-white rounded-xl shadow-md p-6 mb-6 max-w-md mx-auto">
+  <h3 class="text-2xl font-bold text-gray-800 mb-4">Tailwind CSS Demo</h3>
+
+  <p class="text-gray-600 mb-4">
+    This component is styled entirely with Tailwind CSS utility classes.
+  </p>
+
+  <div class="flex flex-wrap gap-2 mb-4">
+    <button class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors">
+      Primary Button
+    </button>
+    <button class="px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors">
+      Secondary Button
+    </button>
+    <button class="px-4 py-2 bg-gray-200 text-gray-800 rounded-lg hover:bg-gray-300 transition-colors">
+      Neutral Button
+    </button>
+  </div>
+
+  <div class="bg-gray-50 rounded-lg p-4">
+    <p class="text-sm text-gray-500 mb-2">Tailwind Features:</p>
+    <ul class="list-disc list-inside text-sm text-gray-600 space-y-1">
+      <li>Utility-first CSS</li>
+      <li>Responsive design</li>
+      <li>Dark mode support</li>
+      <li>Customizable theme</li>
+      <li>Just-in-Time compiler</li>
+    </ul>
+  </div>
+
+  <style>
+    /* You can also add custom CSS within Tailwind components */
+    .tailwind-demo {
+      border: 1px solid #e5e7eb;
+      transition: all 0.2s ease;
+    }
+
+    .tailwind-demo:hover {
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+                  0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    }
+  </style>
+</div>

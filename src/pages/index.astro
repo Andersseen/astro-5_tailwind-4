@@ -1,11 +1,160 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+import ProfessionalTailwind from '../components/ProfessionalTailwind.astro';
+import ProfessionalSass from '../components/ProfessionalSass.astro';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const year = new Date().getFullYear();
 ---
 
 <Layout>
-	<Welcome />
+  <div class="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto">
+      <!-- Header -->
+      <header class="text-center mb-12">
+        <h1 class="text-3xl font-bold text-gray-900 mb-2">
+          Astro 5 + Tailwind 4 + Sass
+        </h1>
+        <p class="text-lg text-gray-600">
+          Professional Demo: CSS Coexistence in Modern Web Development
+        </p>
+      </header>
+
+      <!-- Main Content Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+        <!-- Tailwind Section -->
+        <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+              <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+              </svg>
+            </div>
+            <h2 class="text-xl font-semibold text-gray-800">Tailwind CSS</h2>
+          </div>
+
+          <p class="text-gray-600 mb-6">
+            Utility-first CSS framework with responsive design, dark mode, and JIT compilation.
+          </p>
+
+          <ProfessionalTailwind />
+        </div>
+
+        <!-- Sass Section -->
+        <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-8 h-8 bg-purple-600 rounded-lg flex items-center justify-center">
+              <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M10 12a2 2 0 100-4 2 2 0 000 4z" />
+                <path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd" />
+              </svg>
+            </div>
+            <h2 class="text-xl font-semibold text-gray-800">Sass</h2>
+          </div>
+
+          <p class="text-gray-600 mb-6">
+            CSS preprocessor with variables, mixins, nested rules, and advanced functions.
+          </p>
+
+          <ProfessionalSass />
+        </div>
+      </div>
+
+      <!-- Features Comparison -->
+      <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-8">
+        <h3 class="text-xl font-semibold text-gray-800 mb-6 text-center">
+          Technology Comparison
+        </h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Tailwind Features -->
+          <div>
+            <h4 class="font-medium text-gray-800 mb-4 flex items-center gap-2">
+              <span class="w-2 h-2 bg-blue-600 rounded-full"></span>
+              Tailwind CSS Features
+            </h4>
+            <ul class="space-y-3 text-sm">
+              <li class="flex items-start gap-2">
+                <span class="text-blue-600 mt-1">•</span>
+                <span>Utility-first approach for rapid development</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-blue-600 mt-1">•</span>
+                <span>Responsive design with prefix classes</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-blue-600 mt-1">•</span>
+                <span>Dark mode support out of the box</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-blue-600 mt-1">•</span>
+                <span>Just-in-Time compiler for on-demand styles</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-blue-600 mt-1">•</span>
+                <span>Extensive plugin ecosystem</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Sass Features -->
+          <div>
+            <h4 class="font-medium text-gray-800 mb-4 flex items-center gap-2">
+              <span class="w-2 h-2 bg-purple-600 rounded-full"></span>
+              Sass Features
+            </h4>
+            <ul class="space-y-3 text-sm">
+              <li class="flex items-start gap-2">
+                <span class="text-purple-600 mt-1">•</span>
+                <span>Variables for consistent theming</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-purple-600 mt-1">•</span>
+                <span>Mixins for reusable style patterns</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-purple-600 mt-1">•</span>
+                <span>Nested selectors for cleaner code</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-purple-600 mt-1">•</span>
+                <span>Advanced color functions (lighten, darken)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-purple-600 mt-1">•</span>
+                <span>Partial imports for modular CSS</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Integration Section -->
+        <div class="mt-8 pt-6 border-t border-gray-200">
+          <h4 class="font-medium text-gray-800 mb-3">Integration Benefits</h4>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li class="flex items-start gap-2">
+              <span class="text-green-600 mt-1">•</span>
+              <span>Both systems work seamlessly in Astro 5</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-600 mt-1">•</span>
+              <span>PostCSS processes both Tailwind and Sass</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-600 mt-1">•</span>
+              <span>Component-based architecture for clean separation</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-600 mt-1">•</span>
+              <span>Choose the right tool for each component's needs</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="mt-12 text-center text-sm text-gray-500">
+        <p>Astro 5 + Tailwind 4 + Sass Demo | Professional Web Development | © {year}</p>
+      </footer>
+    </div>
+  </div>
 </Layout>
